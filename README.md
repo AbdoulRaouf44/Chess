@@ -1,4 +1,4 @@
-# Chess
+# Chess : Sani Adamou
 
 Un moteur d'échecs UCI moderne en C# avec recherche alpha-beta, tables de transposition et livre d'ouverture intégré.
 
@@ -179,19 +179,13 @@ Les contributions sont les bienvenues ! N'hésitez pas à :
 4. Pousser vers la branche
 5. Ouvrir une Pull Request
 
-## 📝 License
-
-Ce projet est basé sur le travail de Sebastian Lague (Coding Adventure).
-
 ## 🔗 Ressources
 
 - [UCI Protocol Specification](http://wbec-ridderkerk.nl/html/UCIProtocol.html)
 - [Chess Programming Wiki](https://www.chessprogramming.org/)
 - [Stockfish Chess Engine](https://stockfishchess.org/)
 
-## 📧 Contact
 
-Pour toute question ou suggestion, n'hésitez pas à ouvrir une issue.
 
 ---
 
